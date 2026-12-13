@@ -4,6 +4,16 @@
 
 [官网](https://soundleaf.kicp.fun/) · [官网源码与预览](website/) · [下载安装包](https://github.com/Panda-995/Soundleaf/releases/latest) · [更新记录](CHANGELOG.md)
 
+## 界面预览
+
+以下是仓库保留的[界面设计稿](output/ui/)，实际布局以安装版本为准。
+
+| 书架 · 查看制作进度 | AI 导演 · 调整对白和旁白 |
+| :---: | :---: |
+| ![书架中的小说封面和章节进度](output/ui/01-library.png) | ![AI 导演中的角色对白与分段时间线](output/ui/04-director.png) |
+| **试听 · 对照波形检查原文** | **导出 · 选择需要的章节** |
+| ![试听页的波形与当前朗读段落](output/ui/07-listen.png) | ![导出页的章节清单与音频设置](output/ui/08-export.png) |
+
 ## 先选一种安装方式
 
 | 你的环境 | 从哪里开始 |
